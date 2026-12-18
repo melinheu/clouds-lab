@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-426580260498.us-central1.run.app",
+  "ui_url": "https://storage.googleapis.com/clouds-lab-512716-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-f4c2ee",
+    "chat_replies": 3,
+    "instance": "77225b75",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": "Shall not tale, the aglests? or both us ome noth.\n\nClown:\nHark not you whombly. ",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "487f6ab5",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
